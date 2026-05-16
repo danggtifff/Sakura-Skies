@@ -1,0 +1,5 @@
+[NAME=Player] Hi!!
+[NAME=NPC][SPEAKERSPRITE=NPC] What's a kid like you doing around in these parts?
+[NAME=Player][SPEAKERSPRITE=Player] Looking for my mom!
+[NAME=Player][SPEAKERSPRITE=Player] Have you seen her?!
+[NAME=NPC][SPEAKERSPRITE=NPC] No.

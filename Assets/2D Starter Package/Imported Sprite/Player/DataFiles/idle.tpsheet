@@ -1,0 +1,30 @@
+#
+# Sprite sheet data for Unity.
+#
+# To import these sprites into your Unity project, download "TexturePackerImporter":
+# https://www.codeandweb.com/texturepacker/unity
+#
+# $TexturePacker:SmartUpdate:8809cdf80db5ec8dc885b8d6bc4a1da3:70b7073d0a8bcf9113bde8292217ed75:b699c48b590b4685ff8c55f69c0652c5$
+#
+:format=40300
+:texture=idle.png
+:size=64x64
+:pivotpoints=enabled
+:borders=disabled
+:alphahandling=ClearTransparentPixels
+
+idle;0;48;16;16; 0.5;0.5; 0;0;0;0
+idle_0000_2;16;48;16;16; 0.5;0.5; 0;0;0;0
+idle_0001_3;32;48;16;16; 0.5;0.5; 0;0;0;0
+idle_0002_4;0;48;16;16; 0.5;0.5; 0;0;0;0
+idle_0003_5;48;48;16;16; 0.5;0.5; 0;0;0;0
+idle_0004_6;0;32;16;16; 0.5;0.5; 0;0;0;0
+idle_0005_7;16;32;16;16; 0.5;0.5; 0;0;0;0
+idle_0006_8;32;32;16;16; 0.5;0.5; 0;0;0;0
+idle_0007_7;48;32;16;16; 0.5;0.5; 0;0;0;0
+idle_0008_6;0;48;16;16; 0.5;0.5; 0;0;0;0
+idle_0009_4;0;48;16;16; 0.5;0.5; 0;0;0;0
+idle_0010_3;0;16;16;16; 0.5;0.5; 0;0;0;0
+idle_0011_3;32;48;16;16; 0.5;0.5; 0;0;0;0
+idle_0012_2;16;48;16;16; 0.5;0.5; 0;0;0;0
+idle_0013_1;16;16;16;16; 0.5;0.5; 0;0;0;0

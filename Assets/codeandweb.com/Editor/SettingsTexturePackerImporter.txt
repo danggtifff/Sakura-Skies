@@ -1,0 +1,23 @@
+version: 2
+tpsheetFileNames:
+- Assets/2D Starter Package/Imported Sprite/Player/DataFiles/dash.tpsheet
+- Assets/2D Starter Package/Imported Sprite/Player/DataFiles/death.tpsheet
+- Assets/2D Starter Package/Imported Sprite/Player/DataFiles/idle.tpsheet
+- Assets/2D Starter Package/Imported Sprite/Player/DataFiles/jump.tpsheet
+- Assets/2D Starter Package/Imported Sprite/Player/DataFiles/walk.tpsheet
+- Assets/codeandweb.com/Example/SpriteSheet/sprites.tpsheet
+textureFileNames:
+- Assets/2D Starter Package/Imported Sprite/Player/DataFiles/dash.png
+- Assets/2D Starter Package/Imported Sprite/Player/DataFiles/death.png
+- Assets/2D Starter Package/Imported Sprite/Player/DataFiles/idle.png
+- Assets/2D Starter Package/Imported Sprite/Player/DataFiles/jump.png
+- Assets/2D Starter Package/Imported Sprite/Player/DataFiles/walk.png
+- Assets/codeandweb.com/Example/SpriteSheet/sprites.png
+normalmapFileNames:
+- 
+- 
+- 
+- 
+- 
+- Assets/codeandweb.com/Example/SpriteSheet/sprites_n.png
+enableDebugOutput: 0

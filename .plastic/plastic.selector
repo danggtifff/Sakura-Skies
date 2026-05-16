@@ -1,0 +1,4 @@
+repository "DIGProj/DIGProj@2474250866628@cloud"
+  path "/"
+    br "/main"
+    co "/main"
